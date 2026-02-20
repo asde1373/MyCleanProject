@@ -1,0 +1,5 @@
+/src/*/bin/
+/src/*/obj/
+/src/Maha.Soft.Infrastructure/obj/
+/tests/Maha.Soft.FunctionalTests/obj/
+/tests/Maha.Soft.UnitTests/obj/

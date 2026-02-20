@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourceManagerImpl" format="xml" multifile-model="true">
+    <data-source source="LOCAL" name="cleanarchitecture" uuid="a65d6d14-f4bc-48c1-ae1f-9349bcad3ec8">
+      <driver-ref>sqlserver.jb</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>com.jetbrains.jdbc.sqlserver.SqlServerDriver</jdbc-driver>
+      <jdbc-url>Server=127.0.0.1,38461;User ID=sa;Password=dtQ)3vVS4tE!Xdyx5B1_!P;TrustServerCertificate=true;Initial Catalog=cleanarchitecture</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+    <data-source source="LOCAL" name="cleanarchitecture" uuid="799f6a48-bb62-48c8-be4b-8bfc2a74309d">
+      <driver-ref>sqlserver.jb</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>com.jetbrains.jdbc.sqlserver.SqlServerDriver</jdbc-driver>
+      <jdbc-url>Server=127.0.0.1,37169;User ID=sa;Password=dtQ)3vVS4tE!Xdyx5B1_!P;TrustServerCertificate=true;Initial Catalog=cleanarchitecture</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+    <data-source source="LOCAL" name="cleanarchitecture" uuid="292b2d8b-3c36-42ce-add4-4cbd7680c9b9">
+      <driver-ref>sqlserver.jb</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>com.jetbrains.jdbc.sqlserver.SqlServerDriver</jdbc-driver>
+      <jdbc-url>Server=127.0.0.1,46373;User ID=sa;Password=dtQ)3vVS4tE!Xdyx5B1_!P;TrustServerCertificate=true;Initial Catalog=cleanarchitecture</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+    <data-source source="LOCAL" name="cleanarchitecture" uuid="93a8327d-7c52-4650-a55c-0d67fb74edc6">
+      <driver-ref>sqlserver.jb</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>com.jetbrains.jdbc.sqlserver.SqlServerDriver</jdbc-driver>
+      <jdbc-url>Server=127.0.0.1,42653;User ID=sa;Password=dtQ)3vVS4tE!Xdyx5B1_!P;TrustServerCertificate=true;Initial Catalog=cleanarchitecture</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+    <data-source source="LOCAL" name="cleanarchitecture" uuid="0c2dd77e-e601-4d0a-9bc7-280db15bc205">
+      <driver-ref>sqlserver.jb</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>com.jetbrains.jdbc.sqlserver.SqlServerDriver</jdbc-driver>
+      <jdbc-url>Server=127.0.0.1,41643;User ID=sa;Password=dtQ)3vVS4tE!Xdyx5B1_!P;TrustServerCertificate=true;Initial Catalog=cleanarchitecture</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+    <data-source source="LOCAL" name="cleanarchitecture" uuid="81045690-9c17-4e2d-aa03-677085b487f3">
+      <driver-ref>sqlserver.jb</driver-ref>
+      <synchronize>true</synchronize>
+      <jdbc-driver>com.jetbrains.jdbc.sqlserver.SqlServerDriver</jdbc-driver>
+      <jdbc-url>Server=127.0.0.1,39091;User ID=sa;Password=dtQ)3vVS4tE!Xdyx5B1_!P;TrustServerCertificate=true;Initial Catalog=cleanarchitecture</jdbc-url>
+      <working-dir>$ProjectFileDir$</working-dir>
+    </data-source>
+  </component>
+</project>

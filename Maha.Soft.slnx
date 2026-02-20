@@ -1,0 +1,33 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path=".template.config/template.json" />
+    <File Path="CleanArchitecture.nuspec" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Maha.Soft.Core/Maha.Soft.Core.csproj" />
+    <Project Path="src/Maha.Soft.Infrastructure/Maha.Soft.Infrastructure.csproj" />
+    <Project Path="src/Maha.Soft.UseCases/Maha.Soft.UseCases.csproj" />
+    <Project Path="src/Maha.Soft.Web/Maha.Soft.Web.csproj" />
+  </Folder>
+  <Folder Name="/src/_aspire/">
+    <Project Path="src/Maha.Soft.AspireHost/Maha.Soft.AspireHost.csproj" />
+    <Project Path="src/Maha.Soft.ServiceDefaults/Maha.Soft.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Maha.Soft.FunctionalTests/Maha.Soft.FunctionalTests.csproj">
+      <BuildDependency Project="src/Maha.Soft.Web/Maha.Soft.Web.csproj" />
+    </Project>
+    <Project Path="tests/Maha.Soft.IntegrationTests/Maha.Soft.IntegrationTests.csproj">
+      <BuildDependency Project="src/Maha.Soft.Infrastructure/Maha.Soft.Infrastructure.csproj" />
+    </Project>
+    <Project Path="tests/Maha.Soft.UnitTests/Maha.Soft.UnitTests.csproj" />
+  </Folder>
+</Solution>
